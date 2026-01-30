@@ -1,0 +1,61 @@
+.sidebar{
+  position: sticky;
+  display: flex;
+  flex-direction: column;
+  padding:33px 22px;
+  margin-top: -35px;
+  transition: all 0.5s ease;
+  width: 350px;
+  border-right: 1px solid #33333393;
+  height: 900px;
+}
+
+.closed{
+  width: 140px;
+}
+.bistro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 32px;
+  font-weight: 600;
+}
+.main{
+  font-size: 30px;
+  font-weight: bold;
+}
+.gap{
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  align-items: center;
+  transition: all 0.3s ease;
+  
+}
+.gap.active{
+  background-color: #B71658;
+}
+
+.btns{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.bos-btn{
+  width: 100px;
+  height: 30px;
+  border-radius: 20px;
+  outline: none;
+  border: 1px solid #5A5A5A;
+}
+
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+  border-right: 1px solid #333;
+}
